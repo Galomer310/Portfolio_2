@@ -140,8 +140,8 @@ export const commands = [
 ];
 
 export const stats = [
-  { n: '14', k: { en: 'SHIPPED', he: 'פרויקטים' } },
-  { n: '5', k: { en: 'IN PRODUCTION', he: 'בייצור' } },
+  { n: '16', k: { en: 'SHIPPED', he: 'פרויקטים' } },
+  { n: '6', k: { en: 'IN PRODUCTION', he: 'בייצור' } },
   { n: '3', k: { en: 'PEOPLE I LEAD', he: 'אנשים בצוות שלי' } },
-  { n: '816', k: { en: 'TESTS, ONE SYSTEM', he: 'בדיקות, מערכת אחת' } },
+  { n: '1,600+', k: { en: 'TESTS, ONE SYSTEM', he: 'בדיקות, מערכת אחת' } },
 ];
