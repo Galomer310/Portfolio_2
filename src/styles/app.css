@@ -164,7 +164,8 @@ a:hover { color: #7E3411; text-decoration: underline; }
 .resume-panel {
   position: absolute;
   inset: 3vh 50% auto auto;
-  /* Centred without `left`, so the same rule holds in both directions. */
+  /* `right` and translateX are physical: this centres it in both directions, so
+     Hebrew needs no rule of its own. */
   transform: translateX(50%);
   width: min(760px, 94vw);
   max-height: 94vh;
@@ -177,7 +178,6 @@ a:hover { color: #7E3411; text-decoration: underline; }
   flex-direction: column;
   overflow: hidden;
 }
-[dir="rtl"] .resume-panel { transform: translateX(-50%); }
 
 .resume-bar {
   display: flex;
@@ -203,7 +203,6 @@ a:hover { color: #7E3411; text-decoration: underline; }
 
 @media (max-width: 620px) {
   .resume-panel { inset: 0; transform: none; width: 100%; max-height: 100vh; border-radius: 0; border: 0; }
-  [dir="rtl"] .resume-panel { transform: none; }
   .resume-title { display: none; }
   .resume-download { flex-grow: 1; }
 }
