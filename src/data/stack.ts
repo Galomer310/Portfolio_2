@@ -41,6 +41,22 @@ export const stack: Entry[] = [
     ],
   },
   {
+    id: 'three',
+    name: 'three.js · Rapier',
+    meta: '3D in the browser · physics · scroll-driven scenes',
+    status: 'often',
+    buckets: ['stack'],
+    summary: {
+      en: 'I use 3D where it helps tell something: a company’s services as a bus ride, a portfolio as a place to drive through, a garage with the rider’s own bike.',
+      he: 'אני משתמש בתלת-ממד איפה שהוא עוזר לספר משהו: שירותים של חברה כנסיעת אוטובוס, פורטפוליו כמקום שנוסעים בו, מוסך עם האופנוע של הרוכב עצמו.',
+    },
+    facts: [
+      { k: 'WHERE', v: { en: 'hasaot.co.il, Off-road Portfolio, Weekend Warrior.', he: 'hasaot.co.il, Off-road Portfolio, Weekend Warrior.' } },
+      { k: 'THE EDGE CASE', v: { en: 'A page that must still make sense with no motion, or on a device that cannot draw 3D.', he: 'עמוד שחייב להיות מובן גם בלי תנועה, או במכשיר שלא מסוגל לצייר תלת-ממד.' } },
+      { k: 'LESSON', v: { en: 'Load the 3D last. The text should be there first.', he: 'לטעון את התלת-ממד אחרון. הטקסט צריך להיות שם קודם.' } },
+    ],
+  },
+  {
     id: 'node',
     name: 'Node · Express · Fastify',
     meta: 'REST APIs · JWT auth · Socket.IO',
@@ -68,7 +84,7 @@ export const stack: Entry[] = [
     },
     facts: [
       { k: 'WHERE', v: { en: 'Kiryat Ata, Investments (Neon), Weekend Warrior and Magani (Neon + Drizzle), Manisr.', he: 'קרית אתא, Investments (Neon), Weekend Warrior ומגני (Neon + Drizzle), Manisr.' } },
-      { k: 'HOW DEEP', v: { en: '19 ordered migrations on one system, each recorded and run exactly once, automatically on deploy.', he: '19 מיגרציות מסודרות במערכת אחת, כל אחת מתועדת ורצה בדיוק פעם אחת, אוטומטית בפריסה.' } },
+      { k: 'HOW DEEP', v: { en: '34 ordered migrations on one system, each recorded and run exactly once, automatically on deploy.', he: '34 מיגרציות מסודרות במערכת אחת, כל אחת מתועדת ורצה בדיוק פעם אחת, אוטומטית בפריסה.' } },
       { k: 'LESSON', v: { en: 'A constraint in the database catches the mistakes the code missed.', he: 'אילוץ במסד תופס את הטעויות שהקוד פספס.' } },
     ],
   },
@@ -95,11 +111,11 @@ export const stack: Entry[] = [
     status: 'often',
     buckets: ['stack'],
     summary: {
-      en: 'I test most carefully the things that would hurt someone if they broke, and I make sure a test can fail before I trust it. The transport system has 816 tests, written around what drivers, escorts and parents actually do.',
-      he: 'אני בודק הכי בקפידה את מה שיפגע במישהו אם יישבר, ומוודא שבדיקה יכולה להיכשל לפני שאני סומך עליה. במערכת ההסעות יש 816 בדיקות, שנכתבו סביב מה שנהגים, מלוות והורים עושים בפועל.',
+      en: 'I test most carefully the things that would hurt someone if they broke, and I make sure a test can fail before I trust it. The transport system has more than 1,600 checks, written around what drivers, escorts and parents actually do.',
+      he: 'אני בודק הכי בקפידה את מה שיפגע במישהו אם יישבר, ומוודא שבדיקה יכולה להיכשל לפני שאני סומך עליה. במערכת ההסעות יש יותר מ-1,600 בדיקות, שנכתבו סביב מה שנהגים, מלוות והורים עושים בפועל.',
     },
     facts: [
-      { k: 'WHERE', v: { en: 'Kiryat Ata — 816 tests in 24 suites, run with no database and no network. Investments — 354 with Vitest.', he: 'קרית אתא — 816 בדיקות ב-24 חבילות, רצות בלי מסד נתונים ובלי רשת. Investments — 354 ב-Vitest.' } },
+      { k: 'WHERE', v: { en: 'Kiryat Ata — more than 1,600 checks in 39 suites, run with no database and no network. Bus Trip Intake — 657 with pytest. Investments — 375 with Vitest.', he: 'קרית אתא — יותר מ-1,600 בדיקות ב-39 חבילות, רצות בלי מסד נתונים ובלי רשת. קליטת הזמנות אוטובוסים — 657 ב-pytest. Investments — 375 ב-Vitest.' } },
       { k: 'WHAT IT CAUGHT', v: { en: 'A plan-cache bug that would have delayed a route change by five seconds on a live board.', he: 'באג מטמון שהיה מעכב שינוי מסלול בחמש שניות בלוח חי.' } },
       { k: 'LESSON', v: { en: 'False alarms are expensive: they teach people to ignore the real one.', he: 'התראות שווא עולות ביוקר: הן מלמדות אנשים להתעלם מהאמיתית.' } },
     ],
